@@ -1,0 +1,19 @@
+{
+  "project": "Sales & Inventory Analytics System",
+  "business": "Pharmacy",
+  "currency": "USD",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "counts": {
+    "products": 220,
+    "branches": 3,
+    "warehouses": 3,
+    "invoices": 18003,
+    "sales_lines": 51469,
+    "purchase_orders": 1300,
+    "purchase_order_lines": 7630,
+    "inventory_movements": 59759
+  }
+}

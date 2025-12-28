@@ -1,0 +1,4 @@
+branch_id,branch_name,city,invoices,net_sales,gross_profit,units,gross_margin_pct
+1,Branch 1,Jeddah,6083,3434877.77,674902.11,44745,19.65
+3,Branch 3,Madinah,5995,3399782.9,667177.76,44095,19.62
+2,Branch 2,Dammam,5925,3316591.21,654829.88,43273,19.74

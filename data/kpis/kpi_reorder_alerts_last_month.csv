@@ -1,0 +1,6 @@
+month,warehouse_id,product_id,on_hand,unit_cost,reorder_point_x,inventory_value,is_stockout,sku,product_name,reorder_point_y
+2025-12,1,185,-304,103.3,15,-31403.2,1,RX00185,AstraCare Product 185,15
+2025-12,1,125,-172,47.32,61,-8139.04,1,RX00125,OptiMed Product 125,61
+2025-12,2,185,-1296,103.3,15,-133876.8,1,RX00185,AstraCare Product 185,15
+2025-12,2,125,-662,47.32,61,-31325.84,1,RX00125,OptiMed Product 125,61
+2025-12,3,185,-1486,103.3,15,-153503.8,1,RX00185,AstraCare Product 185,15
